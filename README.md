@@ -34,48 +34,21 @@ The project was designed and implemented using individual electronic components 
 | LEDs | Status indication |
 | SG90 Servo Motor | Mechanical actuation |
 
-## System Architecture
-
-![System Block Diagram](05_Assets/Images/system_block_diagram.png)
-
 ## Circuit Design and Implementation
 
 The project was designed by integrating individual timer circuits, counter circuits and logic-gate configurations to achieve the required launch-control sequence.
 
 The complete hardware implementation was assembled and tested on a breadboard.
 
-![Breadboard Implementation](05_Assets/Images/breadboard_model.jpg)
+## Working Principle
 
-## Working Demonstrations
+The system uses timer-generated signals to control the countdown sequence. The digital counter processes the clock pulses, while the decoder drives the seven-segment display to indicate the countdown values.
 
-### Countdown Operation
-
-![Countdown Demonstration](05_Assets/GIFs/countdown.gif)
-
-### Launch Authorization
-
-![Launch Authorization](05_Assets/GIFs/authorization.gif)
-
-### Abort Operation
-
-![Abort Demonstration](05_Assets/GIFs/abort_operation.gif)
-
-### Servo Activation
-
-![Servo Demonstration](05_Assets/GIFs/servo_activation.gif)
-
-## Component Documentation
-
-Detailed explanations of the individual ICs and electronic components are available in the following sections:
-
-- [Component Documentation](01_Components/)
-- [Circuit Design](02_Circuit_Design/)
-- [Circuit Implementation](03_Circuit_Implementation/)
-- [Working Demonstrations](04_Working_Demonstrations/)
+Logic gates are used to implement the required control conditions and safety-related operations. The system also incorporates LED indicators and a servo motor to demonstrate launch authorization and mechanical actuation.
 
 ## Project Outcomes
 
-The completed prototype demonstrates the integration of timing circuits, digital logic, counting mechanisms and electromechanical actuation in a hardware-based launch control system.
+The completed prototype demonstrates the integration of timing circuits, digital logic, counting mechanisms, display interfacing and electromechanical actuation in a hardware-based launch control system.
 
 ## Future Improvements
 
@@ -85,6 +58,6 @@ The completed prototype demonstrates the integration of timing circuits, digital
 
 ---
 
-**Project Domain:** Electronics and Communication Engineering
+Project Domain: Electronics and Communication Engineering
 
-**Implementation:** Hardware / Digital Electronics
+Implementation: Hardware / Digital Electronics
