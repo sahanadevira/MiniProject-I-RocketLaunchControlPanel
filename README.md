@@ -56,7 +56,7 @@ The completed prototype demonstrates the integration of timing circuits, digital
 - Improved hardware integration.
 - Enhanced monitoring and control mechanisms.
 
-##Demo
+## Demo
 ![Project Demo](github_demo.gif)
 ---
 
