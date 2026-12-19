@@ -56,6 +56,8 @@ The completed prototype demonstrates the integration of timing circuits, digital
 - Improved hardware integration.
 - Enhanced monitoring and control mechanisms.
 
+##Demo
+![Project Demo](github_demo.gif)
 ---
 
 Project Domain: Electronics and Communication Engineering
